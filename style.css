@@ -427,3 +427,126 @@ footer {
   .about-body { grid-template-columns: 1fr; }
   .projects-grid { grid-template-columns: 1fr; }
 }
+
+
+
+
+/* open source */
+
+.opensource-intro {
+  max-width: 650px;
+  margin-top: 1.5rem;
+  color: #6e6e73;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+.contribution-timeline {
+  margin-top: 4rem;
+  margin-left: 1rem;
+  border-left: 1px solid #2d2d2f;
+}
+
+.contribution {
+  position: relative;
+  padding: 0 0 4rem 4rem;
+}
+
+.contribution:last-child {
+  padding-bottom: 1rem;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: -2.05rem;
+  top: 0;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  background: #000;
+  border: 2px solid #2d2d2f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6e6e73;
+  font-size: 0.8rem;
+  transition: border-color 0.25s, color 0.25s;
+}
+
+.contribution:hover .timeline-marker {
+  border-color: #2997ff;
+  color: #2997ff;
+}
+
+.repo-name {
+  color: #6e6e73;
+  font-family: monospace;
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+
+.contribution h3 {
+  font-size: 1.35rem;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  margin: 0.8rem 0;
+  color: #f5f5f7;
+}
+
+.pr-status {
+  color: #6e6e73;
+  font-size: 0.95rem;
+  margin: 0.8rem 0;
+}
+
+.pr-description {
+  color: #8e8e93;
+  font-size: 1rem;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.pr-button {
+  display: inline-flex;
+  margin-top: 1rem;
+  padding: 0.55rem 1rem;
+  border-radius: 980px;
+  background: #f5f5f7;
+  color: #000;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.pr-button:hover {
+  transform: translateY(-2px);
+  opacity: 0.85;
+}
+
+.all-contributions {
+  display: inline-block;
+  margin-top: 2.5rem;
+  color: #2997ff;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.all-contributions:hover {
+  opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  .contribution {
+    padding-left: 3rem;
+  }
+
+  .contribution-timeline {
+    margin-left: 0.5rem;
+  }
+
+  .contribution h3 {
+    font-size: 1.15rem;
+  }
+}
